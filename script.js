@@ -4,7 +4,7 @@ const codes = {
   "AL6377": "https://drive.google.com/file/d/1GHIQU4SJTqwowO63Idx4a_1Mxwu97l60/view?usp=drivesdk",
   "AL6113": "https://drive.google.com/file/d/1dEzJibCQK85eDIeFCxzFZN0umOaR2EBo/view?usp=drivesdk",
   "BA1743": "https://drive.google.com/file/d/1ilOjmZJGqL37VeIl-RHLsmEzp7R3PwWC/view?usp=drivesdk",
-  "AL1919": "https://drive.google.com/file/d/16MZ92u4pCTSaNZsVx8OrC9bzfagP5piA/view?usp=drivesdk",
+  "AL1919": "https://drive.google.com/file/d/17malDlu64fNPM1eGMWxdlZPm65wMj0sx/view?usp=drivesdk",
   "TK3316": "https://drive.google.com/file/d/1wgf3-kO4x9hK7XBefJNl5FRvpG79WXkP/view?usp=drivesdk"
 };
 
