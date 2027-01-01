@@ -3,7 +3,7 @@ const codes = {
   "AA0191": "https://drive.google.com/file/d/1wfQLo0jfYDwgVdWwLyGN5BA1zj93ExY_/view?usp=drivesdk",
   "AL6377": "https://drive.google.com/file/d/1GHIQU4SJTqwowO63Idx4a_1Mxwu97l60/view?usp=drivesdk",
   "AL6113": "https://drive.google.com/file/d/1dEzJibCQK85eDIeFCxzFZN0umOaR2EBo/view?usp=drivesdk",
-  "BA1743": "https://drive.google.com/file/d/1ilOjmZJGqL37VeIl-RHLsmEzp7R3PwWC/view?usp=drivesdk",
+  "AU8819": "https://drive.google.com/file/d/14hAkI6ybfd1Z2zFrtF1NfPGg6y6Qm1OS/view?usp=drivesdk",
   "AL1919": "https://drive.google.com/file/d/17malDlu64fNPM1eGMWxdlZPm65wMj0sx/view?usp=drivesdk",
   "TK3316": "https://drive.google.com/file/d/1wgf3-kO4x9hK7XBefJNl5FRvpG79WXkP/view?usp=drivesdk"
 };
